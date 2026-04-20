@@ -1,0 +1,61 @@
+App.css
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  padding: 20px;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.app.dark {
+  background: #222;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-habit input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.habit-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.habit-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  width: 200px;
+  background: #fff;
+}
+
+.habit-card.completed {
+  background: #d4edda;
+  border-color: #28a745;
+}
+
+.bar-chart {
+  display: flex;
+  gap: 5px;
+  align-items: flex-end;
+}
+
+.bar {
+  width: 30px;
+  background: #007bff;
+  text-align: center;
+  color: white;
+}
